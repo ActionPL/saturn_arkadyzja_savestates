@@ -64,3 +64,4 @@ TRACK 24 MD5: 0AC3F2B99273859B5A16F158FD29F38A
 
 **Description:**
 
+Debug mode unlocked. Starts at main menu with Verus Mode hghlighted.
