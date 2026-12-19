@@ -50,3 +50,4 @@ TRACK 17 MD5: A0EDCAA91CC795BE8B33C887B5C67FE0
 
 **Description:**
 
+Stratos and Lake Side unlocked. Starts at main menuwith 2 Player Mode highlighted.
