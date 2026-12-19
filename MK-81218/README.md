@@ -70,3 +70,4 @@ TRACK 27 MD5: 009EA36C6424367BBE1731383C702EFD
 
 **Description:**
 
+Daytona, Uma and Uma 2 unlocked. Starts at main menu with 2 Player Mode highlighted.
