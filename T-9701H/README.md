@@ -208,3 +208,4 @@ TRACK 96 MD5: 8D5639372D55E37BE02A425E8BC903E3
 
 **Description:**
 
+Starts at main menu with KOMBAT option highlighted.
