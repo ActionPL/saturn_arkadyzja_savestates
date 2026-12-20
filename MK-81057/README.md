@@ -102,4 +102,4 @@ TRACK 43 MD5: 5CA41784E1B12E5EEEA18664C4798920
 
 **Description:**
 
-Starts at main menu.
+Starts at main menu, Deep Scan unlocked.
