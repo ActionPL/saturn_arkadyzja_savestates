@@ -72,3 +72,4 @@ TRACK 28 MD5: 01997714DE100C3E678C90A38C8F361B
 
 **Description:**
 
+ZOOM option unlocked, starts at main menu with VS option highlighted.
