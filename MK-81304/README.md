@@ -1,0 +1,23 @@
+**Game name:**
+
+Dark Savior (USA)
+
+**Game ID:**
+
+MK-81304
+
+**Game format:**
+
+CHD
+
+**Hash:**
+
+CHD DATA SHA1: 348ADF919C424591586470E592E38176FFF20EFC
+
+TRACK 01 MD5: 9CEB6C099A1747E0AC22AD45913FE3FC
+
+TRACK 02 MD5: 72B39816DB6AE5196F5496323B8F8DE3
+
+**Description:**
+
+Starts before the multiplayer fights in Parallel 5.
