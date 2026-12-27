@@ -1,6 +1,6 @@
 **Game name:**
 
-WWS 98
+Worldwide Soccer '98 (USA) (En,Fr,Es)
 
 **Game ID:**
 
