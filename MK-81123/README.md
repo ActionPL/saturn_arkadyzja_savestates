@@ -1,6 +1,6 @@
 **Game name:**
 
-Worldwide Soccer '98 (USA) (En,Fr,Es)
+Worldwide Soccer '98 (USA) (En, Fr, Es)
 
 **Game ID:**
 
@@ -28,3 +28,4 @@ TRACK 06 MD5: 6FB4BEDE1722A48B8FA9C30335ABD52A
 
 **Description:**
 
+Starts at main menu.
