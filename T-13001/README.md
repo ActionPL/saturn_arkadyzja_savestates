@@ -1,0 +1,23 @@
+**Game name:**
+
+Shanghai - Triple-Threat (USA)
+
+**Game ID:**
+
+T-13001
+
+**Game format:**
+
+CHD
+
+**Hash:**
+
+CHD DATA SHA1: DCF201AA8712BA041B180E766FC9351157C4C274
+
+TRACK 01 MD5: 64CE223509D9F32DE51E4F549757C173
+
+TRACK 02 MD5: 423B78A6A99088A850D0DC675581F000
+
+**Description:**
+
+Starts at main menu.

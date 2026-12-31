@@ -1,6 +1,6 @@
 **Game name:**
 
-Nights into Dreams... (USA, Brazil)
+Nights into Dreams... (USA)
 
 **Game ID:**
 
@@ -58,3 +58,4 @@ TRACK 21 MD5: AF332E3EAE2181E34036E8218F2E0ED1
 
 **Description:**
 
+Everything unlocked, starts at main menu.
