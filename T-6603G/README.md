@@ -1,0 +1,23 @@
+**Game name:**
+
+Puyo Puyo Sun (Japan) (Rev A) (10M)
+
+**Game ID:**
+
+T-6603G
+
+**Game format:**
+
+CHD
+
+**Hash:**
+
+CHD DATA SHA1: B8AAC27C280ACDC675459DEBF0E93FA09CF9273A
+
+TRACK 01 MD5: BDC7629B8CB65436994737A79328F4FB
+
+TRACK 02 MD5: 6766BEE9B0363DB69CAF4AD76BEF760E
+
+**Description:**
+
+Starts at main menu.

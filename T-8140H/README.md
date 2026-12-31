@@ -1,0 +1,23 @@
+**Game name:**
+
+Batman Forever - The Arcade Game (USA)
+
+**Game ID:**
+
+T-8140H
+
+**Game format:**
+
+CHD
+
+**Hash:**
+
+CHD DATA SHA1: 5CEF04A0FBC10859BE2DB4156C42D8983F252B73
+
+TRACK 01 MD5: F1BC2587D6CC781CC3A5CD63707959C6
+
+TRACK 02 MD5: DF7C76A234CDD806063621034788ABF3
+
+**Description:**
+
+Starts at main menu.

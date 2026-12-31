@@ -1,0 +1,23 @@
+**Game name:**
+
+Shienryuu (Japan)
+
+**Game ID:**
+
+T-29102G
+
+**Game format:**
+
+CHD
+
+**Hash:**
+
+CHD DATA SHA1: 86DA7D6E9F6D5E9E9CD389AD4DADB5FED32AB623
+
+TRACK 01 MD5: E14B7B246C5A2BB917922D531E4B9512
+
+TRACK 02 MD5: 877F8ACF1D70511811872057AB72C21D
+
+**Description:**
+
+Everything unlocked, starts at main menu.

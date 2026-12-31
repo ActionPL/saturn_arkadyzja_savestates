@@ -1,0 +1,23 @@
+**Game name:**
+
+Guardian Force (Japan)
+
+**Game ID:**
+
+T-9905G
+
+**Game format:**
+
+CHD
+
+**Hash:**
+
+CHD DATA SHA1: 9F3FD2EF8F121BABD2AEBB731513CA7E2D07F04F
+
+TRACK 01 MD5: BCFC800D2697F324F4092D0F3C0B1286
+
+TRACK 02 MD5: D97DFBA2F4A1E0D1272CA1F54EAEA63D
+
+**Description:**
+
+Everything unlocked, starts at main menu.
