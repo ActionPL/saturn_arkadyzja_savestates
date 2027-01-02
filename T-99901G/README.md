@@ -62,3 +62,6 @@ TRACK 23 MD5: 014453E4D1D7BB18128474EFA3C160CA
 
 **Description:**
 
+Starts at main menu. Rounds: 3. 
+Port made by Ardiloso
+ https://segaxtreme.net/resources/tekken-tag-tournament-for-the-sega-saturn.653/
